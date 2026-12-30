@@ -1,1 +1,3 @@
-println("W5_MYAPP_SAFE_BASELINE=true")
+using DocBuildFlags
+println("W5_SYSIMAGE_APP_MAIN=true")
+flush(stdout)
