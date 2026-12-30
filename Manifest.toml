@@ -1,0 +1,18 @@
+# This file is machine-generated - editing it directly is not advised
+
+julia_version = "1.13.4"
+manifest_format = "2.1"
+project_hash = "22e5c787a83c569b266c7033cdd1fd0a60dd72c4"
+
+[[deps.DocBuildFlags]]
+git-tree-sha1 = "56654c602bb7c4025edbbabb814bafdcc8192e7e"
+repo-rev = "w5-sysimage-github"
+repo-url = "https://github.com/aahmed646test/DocBuildFlags.jl.git"
+uuid = "c7a229f4-18c1-42f9-925a-f6c1cf0d5a8a"
+version = "0.1.0"
+
+[[deps.JuliaHubMyAppPackagingLab]]
+deps = ["DocBuildFlags"]
+path = "."
+uuid = "5c4c71c7-2f7b-4a28-8e2b-91ab79ec0c66"
+version = "0.1.0"
