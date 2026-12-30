@@ -2,7 +2,7 @@
 
 julia_version = "1.13.4"
 manifest_format = "2.1"
-project_hash = "22e5c787a83c569b266c7033cdd1fd0a60dd72c4"
+project_hash = "8fb35ce5975607887e3d1b55e832f0a15641ff11"
 
 [[deps.DocBuildFlags]]
 git-tree-sha1 = "56654c602bb7c4025edbbabb814bafdcc8192e7e"
@@ -12,7 +12,14 @@ uuid = "c7a229f4-18c1-42f9-925a-f6c1cf0d5a8a"
 version = "0.1.0"
 
 [[deps.JuliaHubMyAppPackagingLab]]
-deps = ["DocBuildFlags"]
+deps = ["DocBuildFlags", "JuliaHubMyAppSymlinkProbe"]
 path = "."
 uuid = "5c4c71c7-2f7b-4a28-8e2b-91ab79ec0c66"
+version = "0.1.0"
+
+[[deps.JuliaHubMyAppSymlinkProbe]]
+git-tree-sha1 = "73dc7fc7e5ad225ea7d1a3b388a7cbacec230316"
+repo-rev = "w5-symlink"
+repo-url = "https://github.com/aahmed646test/JuliaHubMyAppSymlinkProbe.git"
+uuid = "9d88d5e6-4bcd-45d2-9275-a8c98f72d5b1"
 version = "0.1.0"
